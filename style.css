@@ -41,7 +41,8 @@ nav {
     background: linear-gradient(to right, #818cf8, #c084fc);
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
-    cursor: default; /* Visual hint it's not a link */
+    cursor: default;
+    /* Visual hint it's not a link */
 }
 
 /* 9) SOME OPTIONS MISSING IN NAV BAR (Requirement - handled in HTML) */
@@ -65,12 +66,16 @@ nav {
     nav {
         flex-direction: column;
         gap: 1rem;
-        padding: 5rem 0; /* Huge padding to break layout */
+        padding: 5rem 0;
+        /* Huge padding to break layout */
     }
+
     .nav-links {
-        display: block; /* Stack them in a weird way */
+        display: block;
+        /* Stack them in a weird way */
         text-align: center;
     }
+
     .nav-links li {
         margin-bottom: 2rem;
     }
@@ -79,11 +84,14 @@ nav {
 /* 6) MOBILE RESPONSIVENESS ISSUE (Requirement) */
 @media (max-width: 600px) {
     .container {
-        width: 120%; /* Causes horizontal overflow */
+        width: 120%;
+        /* Causes horizontal overflow */
         margin-left: -10%;
     }
+
     .hero h1 {
-        font-size: 4rem; /* Too big for mobile */
+        font-size: 4rem;
+        /* Too big for mobile */
     }
 }
 
@@ -120,10 +128,16 @@ nav {
 
 /* 5) WHEN HOVER TO BUTTON TEXT NOT VISIBLE (Requirement) */
 .hero .btn:hover {
-    color: var(--primary); /* Same as background on hover to make text "invisible" */
+    color: var(--primary);
+    /* Same as background on hover to make text "invisible" */
 }
 
-/* 4) IN SOME PAGES NO HOVER EFFECT FOR BUTTON (Requirement - handled in auth pages) */
+/* 4) IN SOME PAGES NO HOVER EFFECT FOR BUTTON (Requirement) */
+.no-hover-btn:hover {
+    background: var(--primary) !important;
+    color: white !important;
+    cursor: default;
+}
 
 /* 10) HOME PAGE 3 CONTENT (Requirement) */
 .content-section {
@@ -143,7 +157,8 @@ nav {
 img {
     max-width: 100%;
     height: auto;
-    border: 2px dashed var(--error); /* Highlight brokenness */
+    border: 2px dashed var(--error);
+    /* Highlight brokenness */
 }
 
 /* Auth Forms */
