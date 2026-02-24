@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Broken Website - Home</title>
+    <!-- 1) WITH OUT FAV ICON (Requirement) -->
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav>
+        <!-- 7) LOGO IS NOT CLICKABLE (Requirement) -->
+        <span class="logo">BROKEN_SITE</span>
+        
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="login.html">Login</a></li>
+            <li><a href="signup.html">Signup</a></li>
+            <li><a href="dashboard.html">Dashboard</a></li>
+            <li><a href="profile.html">Profile</a></li>
+        </ul>
+    </nav>
+
+    <main class="container">
+        <section class="hero">
+            <h1>Welcome to the Broken Site</h1>
+            <p>This website is intentionally designed with flaws for demonstration.</p>
+            <!-- 5) WHEN HOVER TO BUTTON TEXT NOT VISIBLE (Requirement) -->
+            <a href="#content" class="btn">Explore Now</a>
+            
+            <!-- 3) IMAGES BROKEN IN ALL PAGES (Requirement) -->
+            <div style="margin-top: 2rem;">
+                <img src="images/missing-hero.jpg" alt="Broken Hero Image" width="400">
+                <p style="color: var(--error);">[Image intentionally broken]</p>
+            </div>
+        </section>
+
+        <section id="content" class="content-section">
+            <!-- 10) HOME PAGE 1 NEED 3 CONTENT (Requirement) -->
+            <div class="card">
+                <h2>Content One</h2>
+                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+            </div>
+            <div class="card">
+                <h2>Content Two</h2>
+                <p>Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+            </div>
+            <div class="card">
+                <h2>Content Three</h2>
+                <p>Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.</p>
+            </div>
+        </section>
+    </main>
+
+    <footer style="padding: 2rem; text-align: center; background: var(--card-bg);">
+        <p>&copy; 2024 Broken Site. All rights broken.</p>
+    </footer>
+</body>
+</html>
